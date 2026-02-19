@@ -1,0 +1,62 @@
+/* Background 3D Gradient */
+body {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+/* 3D Glass Card */
+.glass-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    box-shadow: 
+        0 15px 35px rgba(0, 0, 0, 0.3),
+        0 5px 15px rgba(0, 0, 0, 0.2);
+    transform: perspective(1000px) rotateX(0deg);
+    transition: 0.4s ease;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Card Hover 3D Lift */
+.glass-card:hover {
+    transform: perspective(1000px) rotateX(5deg) translateY(-10px);
+    box-shadow: 
+        0 25px 45px rgba(0, 0, 0, 0.4),
+        0 15px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Input Styling */
+.form-control {
+    border-radius: 10px;
+    border: none;
+    box-shadow: inset 2px 2px 5px rgba(0,0,0,0.1),
+                inset -2px -2px 5px rgba(255,255,255,0.6);
+    transition: 0.3s ease;
+}
+
+/* Input Focus Glow */
+.form-control:focus {
+    box-shadow: 0 0 10px rgba(255, 75, 43, 0.7);
+    border: none;
+}
+
+/* 3D Button */
+.predict-btn {
+    border-radius: 12px;
+    box-shadow: 0 6px 0 #c0392b;
+    transition: 0.2s ease;
+}
+
+/* Button Press Effect */
+.predict-btn:active {
+    transform: translateY(6px);
+    box-shadow: 0 2px 0 #c0392b;
+}
+
+/* Heading Glow */
+h3 {
+    font-weight: bold;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
